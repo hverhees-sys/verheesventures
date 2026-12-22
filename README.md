@@ -24,4 +24,4 @@ De website van Verhees Ventures. Alles in de map `public` staat live op https://
 ## Goed om te weten
 
 - De site laadt niets van buiten: geen externe lettertypen, geen trackers, geen cookies. `public/_headers` staat dat ook niet toe. Komt er iets van buiten bij, zoals statistieken, pas dan de regel `Content-Security-Policy` in dat bestand aan.
-- De foto van de Matterhorn is van Sam Ferrara (CC0, via Wikimedia Commons). Het lettertype is Host Grotesk (SIL Open Font License, zie `public/fonts/OFL.txt`).
+- De foto van de Matterhorn is van Sam Ferrara (CC0, via Wikimedia Commons). Het lettertype is Host Grotesk (SIL Open Font License, zie `public/fonts/OFL.txt`). Het LinkedIn-icoon komt uit Bootstrap Icons (MIT).
