@@ -18,13 +18,13 @@
 <link rel="preload" href="fonts/host-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:"Host Grotesk";src:url(fonts/host-grotesk.woff2) format("woff2");font-weight:300 800;font-display:swap}
-:root{color-scheme:light dark;--rose:#d94e67;--slate:#3a4e6c;--night:#111014;--bg:light-dark(#fff,#111014);--ink:light-dark(#111014,#fff);--side:max(4.4vw,20px)}
+:root{color-scheme:light dark;--rose:#d94e67;--slate:#3a4e6c;--glow:#f4ab72;--soft:#e9e1df;--night:#111014;--bg:light-dark(#fff,#111014);--ink:light-dark(#111014,#fff);--side:max(4.4vw,20px)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:450 19px/1.5 "Host Grotesk",system-ui,sans-serif;overflow-x:clip}
 h1,h2,p{margin:0}
-h2>span{display:block;text-wrap:balance}
+h2>span,.say p>span{display:block;text-wrap:balance}
 .nb{white-space:nowrap}
 a{color:inherit;text-underline-offset:.16em;text-decoration-thickness:.07em}
 a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:5px;border-radius:8px}
@@ -70,18 +70,18 @@ img{display:block;max-width:100%}
 </style>
 <section class="say">
   <h2><span><span class="nb">Go-to-market</span> strategy</span> <span>&amp; execution.</span></h2>
-  <p>We choose the market, the offer and the channels. Then we launch, win customers and scale what works.</p>
-  <svg class="row0" viewBox="0 0 978 392" role="img" aria-label="A zero that grows and opens into the V of Verhees Ventures"><path fill="#d94e67" d="M17 358C26.39 358 34 365.61 34 375C34 384.39 26.39 392 17 392C7.61 392 0 384.39 0 375C0 365.61 7.61 358 17 358ZM107.97 320.21Q121.23 321.63 130.41 331.54Q140 341.88 140 356Q140 370.91 129.46 381.46Q118.91 392 104 392Q89.09 392 78.54 381.46Q68 370.91 68 356Q68 341.88 77.59 331.54Q86.77 321.63 100.03 320.21Q101.05 320.11 101.21 321.12L104 338.72L106.79 321.12Q106.95 320.11 107.97 320.21ZM221.94 268.05 238 328 254.06 268.05Q254.31 267.12 254.9 266.78Q255.49 266.44 256.42 266.69Q256.44 266.69 256.47 266.7Q275.89 272.49 288.53 288.71Q302 306.02 302 328Q302 354.51 283.25 373.25Q264.51 392 238 392Q211.49 392 192.75 373.25Q174 354.51 174 328Q174 306.02 187.47 288.71Q200.11 272.49 219.53 266.7Q221.37 266.15 221.92 267.99Q221.93 268.02 221.94 268.05ZM394.81 192.06 444 327.2 493.19 192.06Q494.3 189.01 497.34 190.12Q497.6 190.22 497.84 190.35Q521.6 203.97 536.07 227.52Q552 253.43 552 284Q552 328.74 520.37 360.37Q488.74 392 444 392Q399.26 392 367.63 360.37Q336 328.74 336 284Q336 253.43 351.93 227.52Q366.4 203.97 390.16 190.35Q392.97 188.74 394.58 191.55Q394.72 191.79 394.81 192.06ZM647.52 63.01 782 344.96 916.48 63.01Q918.68 58.41 923.28 60.61Q924.13 61.01 924.78 61.7Q978 117.73 978 196Q978 277.19 920.59 334.59Q863.19 392 782 392Q700.81 392 643.41 334.59Q586 277.19 586 196Q586 117.73 639.22 61.7Q642.73 58 646.43 61.51Q647.11 62.16 647.52 63.01Z"/><path fill="currentColor" d="M864.81 18.3Q867.12 19.38 867.73 21.07Q868.35 22.77 867.27 25.07Q867.26 25.09 867.25 25.11L786.6 194.2Q784.41 198.8 779.81 196.6Q778.18 195.83 777.4 194.2L696.75 25.11Q694.56 20.51 699.16 18.31Q699.17 18.31 699.19 18.3Q738.29 0 782 0Q825.71 0 864.81 18.3Z"/></svg>
+  <p><span>We write the plan, then we run it.</span> <span>From first customer to scale.</span></p>
+  <svg class="row0" viewBox="0 0 978 392" role="img" aria-label="A zero that grows and opens into the V of Verhees Ventures"><path fill="#d94e67" d="M17 358C26.39 358 34 365.61 34 375C34 384.39 26.39 392 17 392C7.61 392 0 384.39 0 375C0 365.61 7.61 358 17 358ZM107.97 320.21Q121.23 321.63 130.41 331.54Q140 341.88 140 356Q140 370.91 129.46 381.46Q118.91 392 104 392Q89.09 392 78.54 381.46Q68 370.91 68 356Q68 341.88 77.59 331.54Q86.77 321.63 100.03 320.21Q101.05 320.11 101.21 321.12L104 338.72L106.79 321.12Q106.95 320.11 107.97 320.21ZM221.94 268.05 238 328 254.06 268.05Q254.31 267.12 254.9 266.78Q255.49 266.44 256.42 266.69Q256.44 266.69 256.47 266.7Q275.89 272.49 288.53 288.71Q302 306.02 302 328Q302 354.51 283.25 373.25Q264.51 392 238 392Q211.49 392 192.75 373.25Q174 354.51 174 328Q174 306.02 187.47 288.71Q200.11 272.49 219.53 266.7Q221.37 266.15 221.92 267.99Q221.93 268.02 221.94 268.05ZM394.81 192.06 444 327.2 493.19 192.06Q494.3 189.01 497.34 190.12Q497.6 190.22 497.84 190.35Q521.6 203.97 536.07 227.52Q552 253.43 552 284Q552 328.74 520.37 360.37Q488.74 392 444 392Q399.26 392 367.63 360.37Q336 328.74 336 284Q336 253.43 351.93 227.52Q366.4 203.97 390.16 190.35Q392.97 188.74 394.58 191.55Q394.72 191.79 394.81 192.06ZM647.52 63.01 782 344.96 916.48 63.01Q918.68 58.41 923.28 60.61Q924.13 61.01 924.78 61.7Q978 117.73 978 196Q978 277.19 920.59 334.59Q863.19 392 782 392Q700.81 392 643.41 334.59Q586 277.19 586 196Q586 117.73 639.22 61.7Q642.73 58 646.43 61.51Q647.11 62.16 647.52 63.01Z"/><path fill="var(--glow)" d="M864.81 18.3Q867.12 19.38 867.73 21.07Q868.35 22.77 867.27 25.07Q867.26 25.09 867.25 25.11L786.6 194.2Q784.41 198.8 779.81 196.6Q778.18 195.83 777.4 194.2L696.75 25.11Q694.56 20.51 699.16 18.31Q699.17 18.31 699.19 18.3Q738.29 0 782 0Q825.71 0 864.81 18.3Z"/></svg>
 </section>
 
 <style>
-.go{position:relative;overflow:clip;background:var(--slate);color:#fff;padding:clamp(72px,9vw,150px) var(--side) clamp(40px,4vw,64px)}
+.go{position:relative;overflow:clip;background:var(--slate);color:var(--soft);padding:clamp(72px,9vw,150px) var(--side) clamp(40px,4vw,64px)}
 .go h2{font-size:clamp(40px,6.4vw,108px);line-height:.94;font-weight:680;letter-spacing:-.036em}
 .mail{display:block;margin-top:clamp(40px,6vw,96px);width:max-content;max-width:100%;font-size:clamp(25px,6.9vw,118px);line-height:1.08;font-weight:680;letter-spacing:-.03em;white-space:nowrap;text-decoration-thickness:.05em}
 .mail:hover{text-decoration-color:transparent}
 .row{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;margin-top:clamp(26px,3vw,44px)}
-.row .pill{background:#fff;color:var(--night)}
-footer{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between;margin-top:clamp(80px,10vw,170px);padding-top:22px;border-top:1px solid rgb(255 255 255/.4);font-size:16px}
+.row .pill{background:var(--glow);color:var(--night)}
+footer{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between;margin-top:clamp(80px,10vw,170px);padding-top:22px;border-top:1px solid color-mix(in srgb,var(--soft) 40%,transparent);font-size:16px}
 </style>
 <section class="go" id="go">
   <h2><span>Founding, funding or exiting?</span> <span>Let’s go.</span></h2>

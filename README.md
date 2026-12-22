@@ -18,7 +18,7 @@ De website van Verhees Ventures. Alles in de map `public` staat live op https://
 ## Aanpassen
 
 - **Tekst:** staat in `public/index.html`, alleen in het Engels.
-- **Kleuren:** `--rose` (`#d94e67`, logo en vormen), `--slate` (`#3a4e6c`, het onderste blok) en `--night` bovenaan `index.html`. Het roze staat ook in de bestanden van het logo en in de rij cirkels, het blauw ook in `404.html`.
+- **Kleuren:** `--rose` (`#d94e67`, logo en vormen), `--slate` (`#3a4e6c`, het onderste blok), `--glow` (`#f4ab72`, het driehoekje en de knop), `--soft` (`#e9e1df`, de letters op het blauw) en `--night` bovenaan `index.html`. Het roze staat ook in de bestanden van het logo en in de rij cirkels, en `404.html` heeft zijn eigen kopie van het blauw, het oranje en de zachte letterkleur.
 - **Deelplaatje:** `public/og.jpg` verschijnt als je de link deelt. Pas het aan als de kop of het logo verandert.
 
 ## Goed om te weten
