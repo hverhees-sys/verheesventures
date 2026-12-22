@@ -18,7 +18,7 @@ De website van Verhees Ventures. Alles in de map `public` staat live op https://
 ## Aanpassen
 
 - **Tekst:** staat in `public/index.html`, alleen in het Engels.
-- **Kleuren:** `--coral` en `--night` bovenaan `index.html`. De koraalkleur staat ook in de bestanden van het logo en in de rij cirkels.
+- **Kleuren:** `--dusk` (het roze, `#f16c84`) en `--night` bovenaan `index.html`. Het roze staat ook in de bestanden van het logo, in de rij cirkels en in `404.html`.
 - **Deelplaatje:** `public/og.jpg` verschijnt als je de link deelt. Pas het aan als de kop of het logo verandert.
 
 ## Goed om te weten
