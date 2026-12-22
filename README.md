@@ -12,13 +12,13 @@ De website van Verhees Ventures. Alles in de map `public` staat live op https://
 
 ## Domeinen en e-mail
 
-- verheesventures.com is het hoofddomein. verheesventures.nl en de www-varianten verwijzen daarnaar door, met het pad erbij. Elk domein moet in Cloudflare als Custom Domain aan de Worker hangen (Settings, Domains & Routes), anders komt het verkeer niet bij de Worker.
+- verheesventures.com is het hoofddomein. www.verheesventures.com verwijst daarnaar door, met het pad erbij. verheesventures.nl doet dat ook zodra dat domein er is; het script is er al klaar voor. Elk domein moet in Cloudflare als Custom Domain aan de Worker hangen (Settings, Domains & Routes), anders komt het verkeer niet bij de Worker.
 - LFG@verheesventures.com komt binnen via Email Routing in Cloudflare, met een catch-all voor alle andere adressen op het domein.
 
 ## Aanpassen
 
 - **Tekst:** staat in `public/index.html`, alleen in het Engels.
-- **Kleuren:** `--dusk` (het roze, `#f16c84`) en `--night` bovenaan `index.html`. Het roze staat ook in de bestanden van het logo, in de rij cirkels en in `404.html`.
+- **Kleuren:** `--rose` (`#d94e67`, logo en vormen), `--slate` (`#3a4e6c`, het onderste blok) en `--night` bovenaan `index.html`. Het roze staat ook in de bestanden van het logo en in de rij cirkels, het blauw ook in `404.html`.
 - **Deelplaatje:** `public/og.jpg` verschijnt als je de link deelt. Pas het aan als de kop of het logo verandert.
 
 ## Goed om te weten
